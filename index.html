@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeepGuard Demo Site</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 16px; color: #2D0000; background: #EEEAD7; }
+    h1 { color: #6D0808; }
+    .grid { display: flex; flex-wrap: wrap; gap: 16px; }
+    figure { margin: 0; background: #fff; padding: 10px; border: 1px solid #757D6F; border-radius: 8px; }
+    img { width: 256px; height: auto; display: block; }
+    figcaption { margin-top: 6px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>DeepGuard test page</h1>
+  <p>This page exists only to test an educational image scanner. It contains consented test images and a deepfake of the owner, made for a university project.</p>
+
+  <div class="grid">
+    <figure>
+      <img src="fake1.jpg" alt="test image: manipulated copy">
+      <figcaption>Image A</figcaption>
+    </figure>
+    <figure>
+      <img src="fake2.jpg" alt="test image: resized copy">
+      <figcaption>Image B</figcaption>
+    </figure>
+    <figure>
+      <img src="f3 medium diabetic.jpg" alt="test image: unrelated">
+      <figcaption>Image C</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
